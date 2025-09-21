@@ -1,0 +1,3 @@
+C:/Users/Yago/CLionProjects/CursoCpp/cmake-build-debug/CMakeFiles/CursoC__.dir
+C:/Users/Yago/CLionProjects/CursoCpp/cmake-build-debug/CMakeFiles/edit_cache.dir
+C:/Users/Yago/CLionProjects/CursoCpp/cmake-build-debug/CMakeFiles/rebuild_cache.dir
